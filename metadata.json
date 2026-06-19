@@ -1,0 +1,6 @@
+{
+  "name": "Lamba Properties",
+  "description": "Premium property management and real estate consulting in Hisar, Haryana. Trusted property advisors with verified residential, commercial, and industrial property deals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
